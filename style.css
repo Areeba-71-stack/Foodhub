@@ -1,0 +1,492 @@
+
+/* =====================================
+   FOODHUB - MODERN WEBSITE DESIGN
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    color: #292929;
+    line-height: 1.6;
+}
+
+/* =====================================
+   NAVBAR
+===================================== */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+
+    padding: 18px 8%;
+
+    background: #ffffff;
+
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.07);
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navbar h1 {
+    color: #e65b32;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.navbar nav a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #e65b32;
+}
+
+/* =====================================
+   HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 390px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 70px 10%;
+
+    background:
+        radial-gradient(circle at 85% 25%, #ffe0c2 0%, transparent 35%),
+        linear-gradient(120deg, #fff1df, #ffe2cf);
+
+    text-align: left;
+}
+
+.hero h2 {
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 800;
+    color: #292929;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #666666;
+    max-width: 550px;
+}
+
+/* =====================================
+   FOOD MENU
+===================================== */
+
+#menu {
+    padding: 65px 8%;
+    background: #fffaf3;
+}
+
+#menu > h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 38px;
+    color: #292929;
+}
+
+#menu > h2::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #e65b32;
+    margin: 12px auto 0;
+    border-radius: 5px;
+}
+
+/* =====================================
+   FOOD CARDS
+===================================== */
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.food-card {
+    background: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+
+    border: 1px solid #f1e9df;
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.food-card img {
+    width: 100%;
+    height: 225px;
+    object-fit: cover;
+    display: block;
+    background: #f4eee6;
+}
+
+.food-card h3 {
+    font-size: 21px;
+    color: #292929;
+    padding: 18px 20px 5px;
+}
+
+.food-card p {
+    padding: 0 20px;
+    color: #777777;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.food-card p strong {
+    color: #e65b32;
+    font-size: 19px;
+}
+
+/* Price area */
+
+.food-card p:has(strong) {
+    margin-top: auto;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+/* Add to Cart Button */
+
+.add-btn {
+    background: #e65b32;
+    color: #ffffff;
+
+    border: none;
+    border-radius: 8px;
+
+    padding: 12px 18px;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.food-card .add-btn {
+    margin: 0 20px 20px;
+}
+
+.add-btn:hover {
+    background: #c94725;
+    transform: translateY(-2px);
+}
+
+.add-btn:disabled {
+    background: #aaaaaa;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* =====================================
+   SHOPPING CART
+===================================== */
+
+#cart-section {
+    padding: 55px 8%;
+    background: #fff0e2;
+}
+
+#cart-section > h2 {
+    font-size: 30px;
+    margin-bottom: 22px;
+    color: #292929;
+}
+
+#cart-section > p {
+    color: #555555;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+#cart-count {
+    color: #e65b32;
+    font-weight: bold;
+}
+
+#cart-items {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    min-height: 65px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+#cart-items > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+
+    padding: 13px 5px;
+    border-bottom: 1px solid #eeeeee;
+
+    color: #444444;
+}
+
+#cart-items > div:last-child {
+    border-bottom: none;
+}
+
+#cart-items button {
+    background: #555555;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 13px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#cart-items button:hover {
+    background: #333333;
+}
+
+#cart-section > h3 {
+    font-size: 22px;
+    margin: 22px 0;
+    color: #292929;
+}
+
+#cart-total {
+    color: #e65b32;
+}
+
+/* Clear Cart Button */
+
+#clear-cart {
+    margin-bottom: 25px;
+}
+
+/* Divider */
+
+#cart-section hr {
+    border: none;
+    border-top: 1px solid #e6d6c7;
+    margin: 25px 0 35px;
+}
+
+/* =====================================
+   CUSTOMER DETAILS
+===================================== */
+
+#cart-section form {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 20px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+#cart-section form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #444444;
+    align-self: end;
+}
+
+#cart-section form input:not([type="hidden"]),
+#cart-section form textarea {
+    width: 100%;
+    padding: 13px 14px;
+
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+
+    background: #fffdfb;
+    outline: none;
+
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+#cart-section form input:focus,
+#cart-section form textarea:focus {
+    border-color: #e65b32;
+    box-shadow: 0 0 0 3px rgba(230, 91, 50, 0.12);
+}
+
+#cart-section form textarea {
+    min-height: 105px;
+    resize: vertical;
+}
+
+#cart-section form button {
+    grid-column: 1 / -1;
+    justify-self: start;
+    min-width: 160px;
+    margin-top: 12px;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #252525;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+footer p {
+    color: #dddddd;
+    font-size: 14px;
+}
+
+/* =====================================
+   TABLET RESPONSIVENESS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .food-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    #menu,
+    #cart-section {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        padding: 18px 15px;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .navbar nav a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 280px;
+        padding: 45px 7%;
+    }
+
+    .hero h2 {
+        font-size: 35px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    #menu {
+        padding: 45px 6%;
+    }
+
+    #menu > h2 {
+        font-size: 29px;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .food-card img {
+        height: 230px;
+    }
+
+    #cart-section {
+        padding: 40px 6%;
+    }
+
+    #cart-section > h2 {
+        font-size: 25px;
+    }
+
+    #cart-section form {
+        grid-template-columns: 1fr;
+        padding: 22px;
+    }
+
+    #cart-section form button {
+        grid-column: 1;
+        width: 100%;
+    }
+
+    #cart-items > div {
+        align-items: flex-start;
+    }
+
+    footer {
+        padding: 22px 12px;
+    }
+}
