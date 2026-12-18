@@ -1,53 +1,61 @@
-# Foodhub – Project Documentation
+# 🍔 Foodhub – Online Food Ordering System
 
-## 1. Project Introduction
+## 📌 About the Project
 
-Foodhub is an online food ordering system developed as a semester project. It provides users with a platform to explore food items and place food orders online.
+Foodhub is a web-based online food ordering system developed as a semester project. It allows customers to explore food items, view prices, add items to their cart, and place orders online.
 
-## 2. Technologies Used
+It also provides an admin panel to manage food items and customer orders.
 
-- HTML – Website structure
-- CSS – Website styling
-- JavaScript – Interactive functionality
-- PHP – Backend development
-- MySQL – Database management
+## 🚀 Technologies Used
 
-## 3. Project Features
+- HTML
+- CSS
+- JavaScript
+- PHP
+- MySQL
 
-- User-friendly interface
-- Food menu display
-- Food item browsing
-- Online food ordering
-- Database connectivity
+## ✨ Main Features
 
-## 4. Project Functionality
+- Browse available food items.
+- View food prices.
+- Add food items to cart.
+- Place food orders.
+- Admin panel for managing food items and orders.
+- Database management using MySQL.
 
-Users can browse available food items and use the ordering features provided by the system.
+## ⚙️ Installation
 
-The PHP backend handles server-side operations, while MySQL stores project data.
+For installation and setup instructions, see:
 
-## 5. System Requirements
+[INSTALLATION.md](INSTALLATION.md)
 
-- Windows/Linux
+## 📖 Documentation
+
+For detailed project information and functionality, see:
+
+[DOCUMENTATION.md](DOCUMENTATION.md)
+
+## 💻 Requirements
+
 - XAMPP
 - PHP
 - MySQL
-- Modern Web Browser
+- Web Browser
 
-## 6. Project Structure
+## 👩‍💻 Developer
 
-The project contains frontend files, backend PHP files, styling files, JavaScript files, images and database files.
+**Name:** Areeba
 
-## 7. Developer Information
+**Project:** Foodhub
 
-Developer Name: Areeba
+**Project Type:** Semester Project
 
-Project Name: Foodhub
+**Signature:** Areeba
 
-Project Type: Semester Project
+## 📜 License
 
-Student Signature: Areeba
+This project is developed for educational purposes.
 
-## 8. Conclusion
+---
 
-Foodhub demonstrates the development of a web-based food ordering system using frontend and backend web technologies.
+⭐ Thank you for visiting Foodhub!
